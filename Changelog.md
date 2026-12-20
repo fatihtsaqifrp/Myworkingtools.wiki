@@ -2,8 +2,79 @@
 
 Riwayat lengkap commit repo, dari commit pertama hingga HEAD. Versi dicantumkan jika ada pada pesan commit. Entri terbaru ditampilkan lebih dahulu.
 
+## 2026-12-20
+
+- 2026-12-20 · `3f2dac4` · `v1.0.58.25` — docs(github): rebuild wiki navigation and improve contributor workflows
+- 2026-12-20 · `ef2e93b` · `v1.0.58.23` — feat(menstrual): add tabbed tracking, daily trends, private PDF reports and reminders
+- 2026-12-20 · `086dfde` · `v1.0.58.21` — fix(menstrual): unify daily flow and ranges for cycle history and predictions
+- 2026-12-20 · `cb3401e` · `v1.0.58.18` — fix(security): protect browser data across updates, restores and concurrent finance edits
+- 2026-12-20 · `e3c6a08` · `v1.0.58.16` — fix(finance): correct installment principal and guide savings by account and investment
+- 2026-12-20 · `6972459` · `v1.0.58.14` — feat(finance): plan and track personal savings goals with inflation and Gemini guidance
+
+## 2026-12-11
+
+- 2026-12-11 · `af6d094` · `v1.0.58.12` — Sediakan tautan langsung untuk unduhan video Photobox
+- 2026-12-11 · `390d3ef` · `v1.0.58.10` — Tampilkan formulir dan pencarian Gemini di atas buku alamat
+- 2026-12-11 · `0d7fbc2` · `v1.0.58.8` — Perbaiki unduhan video Photobox sesi bersama
+- 2026-12-11 · `098b0f4` · `v1.0.58.6` — Aktifkan isolasi untuk dua game Godot lainnya
+- 2026-12-11 · `d93ec7a` · `v1.0.58.4` — Perbaiki isolasi lintas origin untuk game Godot berutas
+- 2026-12-11 · `f7652c7` · `v1.0.58.2` — Hapus game Waves duplikat dan perbaiki cache sematan
+- 2026-12-11 · `4ee434c` · `v1.0.58.0` — Satukan menu permainan dan tampilkan sematan langsung
+- 2026-12-11 · `b9e1385` · `v1.0.57.0` — Lengkapi sematan semua game Putu dari itch.io
+- 2026-12-11 · `1219257` · `v1.0.56.0` — Tambahkan game Putu dan rapikan kategori Koleksi Game Web
+- 2026-12-11 · `f67d11f` · `v1.0.55.0` — Tambahkan katalog koleksi embed games di Mini Games
+- 2026-12-11 · `904f208` · `v1.0.54.0` — Tambahkan Universal Clipboard E2E dan 7 Multiplayer Mini Games
+
+## 2026-12-10
+
+- 2026-12-10 · `05aca0c` · `v1.0.53.6` — Tambahkan template atas bawah dan impor logo Smart Mailing
+
+## Smart Mailing · v1.0.53.0
+
+- Tambah buku alamat lokal, seed Excel privat, cetak label berpasangan, editor template, PDF vektor, riwayat, pencarian alamat publik Gemini, dan integrasi Backup Lokal.
+
+## 2026-12-09
+
+- 2026-12-09 · `2e5b83d` · `v1.0.53.4` — Tambahkan kilau bintang pada lampu pohon Natal
+- 2026-12-09 · `6ee61ad` · `v1.0.53.2` — Tampilkan ilustrasi pohon Natal di dashboard
+- 2026-12-09 · `1ce316e` · `v1.0.53.0` — Tambahkan Smart Mailing untuk cetak alamat surat
+- 2026-12-09 · `2d88799` · `v1.0.52.4` — Perbarui proyeksi keuangan, optimasi gambar, dan animasi musiman
+- 2026-12-09 · `27cd22d` · `v1.0.52.2` — Tambahkan animasi ASCII 3D untuk hero tema spesial
+- 2026-12-09 · `e73fb4a` · `v1.0.52.0` — Tambah pendamping AI dan pelacak ganti pembalut
+
+## 2026-12-08
+
+- 2026-12-08 · `72f956b` · `v1.0.51.0` — Rapikan Spin Wheel dan pindahkan ke Tools lainnya
+- 2026-12-08 · `0113720` · `v1.0.50.0` — Tambah kamera langsung untuk OCR
+- 2026-12-08 · `5135e82` · `v1.0.49.0` — Tambah filter PDF per rekening dan analisis dinamis
+- 2026-12-08 · `a2e807f` · `v1.0.48.0` — Tambah Kartu Belajar, Kuis, dan Spin Wheel
+- 2026-12-08 · `7a6651e` · `v1.0.47.0` — Perjelas navigasi dan panduan Engineering
+- 2026-12-08 · `a972956` · `v1.0.46.0` — Tambah catatan harian menstruasi
+- 2026-12-08 · `0d674a1` · `v1.0.45.0` — Selaraskan panel favorit dengan tema Natal
+- 2026-12-08 · `9be79cc` · `v1.0.44.0` — Tambahkan menu Favorit dan samakan kartu alat
+- 2026-12-08 · `ea751b0` · `v1.0.43.2` — Perbaiki label navigasi bahasa Inggris
+- 2026-12-08 · `a17fb8c` · `v1.0.43.0` — Tambahkan pemeriksa dan pembersih metadata PDF
+- 2026-12-08 · `5ddcc9f` · `v1.0.42.0` — Tambahkan fitur invoice dan kwitansi PDF
+- 2026-12-08 · `1a12163` · `v1.0.41.0` — Tambah pengacak kelompok untuk Pendidikan
+- 2026-12-08 · `c51d69d` · `v1.0.40.0` — Tambah pustaka template dokumen lokal
+- 2026-12-08 · `2b9f288` · `v1.0.39.0` — Tambah favorit, mode profesi, dan pencarian cepat
+- 2026-12-08 · `90d7664` · `v1.0.38.0` — Tambahkan konversi satuan laboratorium
+- 2026-12-08 · `f438577` · `v1.0.37.0` — Tambahkan kalkulator tanggal dan hari kerja
+- 2026-12-08 · `37b3afb` · `v1.0.36.0` — Perbaiki resume timer setelah dijeda
+- 2026-12-08 · `fee62fd` · `v1.0.35.0` — Tambahkan timer dan stopwatch lokal
+- 2026-12-08 · `404a319` · `v1.0.34.0` — Tambahkan catatan cepat lokal
+- 2026-12-08 · `73f19bd` · `v1.0.33.0` — Tambahkan pelacak tugas dan kebiasaan lokal
+- 2026-12-08 · `31aaa58` · `v1.0.32.2` — Catat verifikasi bersih utilitas Gelombang 1
+- 2026-12-08 · `65f8b39` · `v1.0.32.0` — Tambahkan jam dunia dan konversi zona waktu
+- 2026-12-08 · `ae3109e` · `v1.0.31.0` — Tambahkan terbilang dan utilitas pengembang
+- 2026-12-08 · `c043f1d` · `v1.0.30.0` — Tambahkan kalkulator usia lokal
+- 2026-12-08 · `54fdd48` · `v1.0.29.0` — Tambahkan pembuat password lokal
+
 ## 2026-12-06
 
+- 2026-12-06 · `1aef1bf` · `v1.0.28.0` — Tambahkan failover untuk enam lane Gemini
+- 2026-12-06 · `e591f37` · `v1.0.27.0` — Tampilkan impor CSV sebagai menu keuangan
+- 2026-12-06 · `5b11104` · `v1.0.26.0` — Tambahkan impor CSV untuk buku keuangan
 - 2026-12-06 · `4b5f0ff` · `v1.0.25.2` — Dokumentasikan sinkronisasi Wiki dan roadmap GitHub
 - 2026-12-06 · `a59eed9` · `v1.0.25.0` — Rapikan README, aturan push/versi, changelog historis, dan sinkronisasi GitHub
 - 2026-12-06 · `aa4a60b` · `v1.0.24.1` — Fix production FFmpeg worker loading
